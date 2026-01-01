@@ -1,0 +1,7 @@
+{
+  "name": "Aura Productions - Cinematic Digital Experience",
+  "description": "A high-performance, immersive portfolio platform for Aura Productions featuring cinematic motion, sound design, and an AI creative consultant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
